@@ -1,6 +1,6 @@
 # Hi, I'm Pradeep 👋
 
-Founder building businesses and software in Coimbatore (Kovai).
+Founder building businesses and software products.
 
 ## What I work on
 
